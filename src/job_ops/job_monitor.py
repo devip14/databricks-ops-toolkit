@@ -1,7 +1,7 @@
 """
 Monitors Databricks job runs — surfaces failures, long-running jobs,
 and top failing jobs by user/service principal. Mirrors the New Relic
-dashboard faceted table widgets built at Capital One.
+dashboard faceted table widgets for large-scale Databricks environments.
 """
 from dataclasses import dataclass
 from datetime import datetime, timezone

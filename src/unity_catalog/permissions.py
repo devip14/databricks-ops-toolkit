@@ -1,7 +1,7 @@
 """
 Unity Catalog permission manager — audits and remediates access for users,
 groups, and service principals across catalogs, schemas, and tables.
-Based on patterns used during Talos → Unity Catalog migration at Capital One.
+Based on patterns used during large-scale Talos → Unity Catalog migrations in enterprise environments.
 """
 from dataclasses import dataclass
 
