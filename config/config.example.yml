@@ -1,0 +1,14 @@
+# Copy to config.yml and fill in values — never commit config.yml
+databricks:
+  host: "https://your-workspace.azuredatabricks.net"
+  # Set DATABRICKS_TOKEN env var — do not hardcode
+
+alerts:
+  webhook_url: ""          # Slack/PagerDuty webhook (optional)
+  email: ""                # SES recipient email (optional)
+  email_from: ""           # SES sender email
+
+thresholds:
+  idle_cluster_hours: 4
+  long_running_job_minutes: 120
+  large_cluster_workers: 20
